@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - EduPro</title>
+    <!-- Importing modern 'Outfit' font for premium typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Connecting to the existing style.css file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="editof.html" class="logo" style="text-decoration: none;">EduPro.</a>
+        <ul class="nav-links">
+            <li><a href="editof.html">Home</a></li>
+            <li><a href="editof.html#courses">Courses</a></li>
+            <li><a href="editof.html#mentors">Mentors</a></li>
+        </ul>
+        <a href="signin.html" class="btn-outline">Sign In</a>
+    </nav>
+
+    <div class="auth-container fade-in-up">
+        <div class="auth-box">
+            <h2>Create an Account</h2>
+            <p>Join thousands of learners and level up your skills.</p>
+
+            <form action="editof.html">
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="John Doe" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn-primary auth-btn">Proceed →</button>
+            </form>
+
+            <div class="auth-links">
+                <span>Already have an account?</span>
+                <a href="signin.html">Sign In</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

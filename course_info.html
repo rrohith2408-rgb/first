@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Information - EduPro</title>
+    <!-- Importing modern 'Outfit' font for premium typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Connecting to the existing style.css file -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .info-header {
+            text-align: center;
+            padding: 4rem 5% 2rem;
+        }
+        .info-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--secondary), #fde047);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .info-header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+        .course-details-container {
+            display: flex;
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 5% 5rem;
+            flex-wrap: wrap;
+        }
+        .main-content {
+            flex: 2;
+            min-width: 300px;
+        }
+        .sidebar {
+            flex: 1;
+            min-width: 300px;
+        }
+        .detail-section {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+        }
+        .detail-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: white;
+            border-bottom: 1px solid var(--glass-border);
+            padding-bottom: 0.5rem;
+        }
+        .detail-list {
+            list-style: none;
+        }
+        .detail-list li {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+        .detail-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #4ade80;
+            font-weight: bold;
+        }
+        .curriculum-item {
+            border-bottom: 1px solid var(--glass-border);
+            padding: 1rem 0;
+            display: flex;
+            justify-content: space-between;
+        }
+        .curriculum-item:last-child {
+            border-bottom: none;
+        }
+        .enroll-card {
+            background: linear-gradient(135deg, rgba(109, 40, 217, 0.2), rgba(236, 72, 153, 0.1));
+            border: 1px solid var(--primary);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            position: sticky;
+            top: 2rem;
+        }
+        .enroll-card .price {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            color: white;
+        }
+        .enroll-card p {
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+        .enroll-btn {
+            width: 100%;
+            padding: 1.2rem;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="editof.html" class="logo" style="text-decoration: none;">EduPro.</a>
+        <ul class="nav-links">
+            <li><a href="editof.html">Home</a></li>
+            <li><a href="editof.html#courses">Courses</a></li>
+            <li><a href="editof.html#mentors">Mentors</a></li>
+        </ul>
+        <a href="signin.html" class="btn-outline">Sign In</a>
+    </nav>
+
+    <header class="info-header fade-in-up">
+        <div class="badge">📘 Full Access Trial</div>
+        <h1>Master Your Creative Skills</h1>
+        <p>Before you begin, here is everything you need to know about what you will learn, the requirements, and how to succeed in our courses.</p>
+    </header>
+
+    <div class="course-details-container fade-in-up" style="animation-delay: 0.2s;">
+        <div class="main-content">
+            <div class="detail-section">
+                <h2>🎯 What You'll Learn</h2>
+                <ul class="detail-list">
+                    <li><strong>Professional Workflows:</strong> Learn how industry professionals organize files, manage projects, and deliver fast results.</li>
+                    <li><strong>Advanced Editing Techniques:</strong> Master J-cuts, L-cuts, speed ramping, and precise audio synchronization.</li>
+                    <li><strong>Color Grading Science:</strong> Understand scopes, color space, LUTs, and how to create a cinematic look from scratch.</li>
+                    <li><strong>Motion Graphics & VFX:</strong> Create dynamic title sequences, logo reveals, and compositing trick shots.</li>
+                    <li><strong>Sound Design:</strong> Sweeten audio, remove background noise, and mix soundscapes that keep audiences engaged.</li>
+                </ul>
+            </div>
+
+            <div class="detail-section">
+                <h2>📚 Curriculum Overview</h2>
+                <div class="curriculum-item">
+                    <span>Module 1: The Basics & Software Setup</span>
+                    <span style="color: var(--text-muted);">2 Hours</span>
+                </div>
+                <div class="curriculum-item">
+                    <span>Module 2: Cutting, Pacing, and Storytelling</span>
+                    <span style="color: var(--text-muted);">4 Hours</span>
+                </div>
+                <div class="curriculum-item">
+                    <span>Module 3: Audio Mastery & Sound Effects</span>
+                    <span style="color: var(--text-muted);">3 Hours</span>
+                </div>
+                <div class="curriculum-item">
+                    <span>Module 4: Color Correction & Grading</span>
+                    <span style="color: var(--text-muted);">3.5 Hours</span>
+                </div>
+                <div class="curriculum-item">
+                    <span>Module 5: Exporting & Client Handoff</span>
+                    <span style="color: var(--text-muted);">1.5 Hours</span>
+                </div>
+            </div>
+            
+            <div class="detail-section">
+                <h2>💻 Requirements</h2>
+                <ul class="detail-list">
+                    <li>A Mac or PC capable of running basic editing software (Premiere Pro, DaVinci Resolve, or Final Cut).</li>
+                    <li>Basic understanding of how to use a computer. No prior video editing experience required!</li>
+                    <li>Desire to learn and practice.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="enroll-card">
+                <div style="font-size: 1.5rem; margin-bottom: 1rem;">Start Your Journey</div>
+                <div class="price">Free</div>
+                <p>For the first 7 days. Full access to all modules, materials, and community features.</p>
+                <form action="signup.html">
+                    <button type="submit" class="btn-primary enroll-btn">Enroll Now</button>
+                </form>
+                <div style="margin-top: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">
+                    Cancel anytime. No commitment.
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
